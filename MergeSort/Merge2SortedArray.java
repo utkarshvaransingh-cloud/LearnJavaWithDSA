@@ -26,6 +26,6 @@ public class Merge2SortedArray {
             else c[k++]=b[j++];
         }
         while (i<a.length) c[k++]=a[i++];
-        while (j<b.length) c[k++]=b[j++];
+        while (j<b.length) c[k++]=b[j++]; 
     }
 }
