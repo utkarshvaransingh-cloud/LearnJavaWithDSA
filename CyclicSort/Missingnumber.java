@@ -5,7 +5,7 @@ public class Missingnumber {
     }   
     public static int Missingnumber(int[] arr){ // 5 3 1 2 6
         int i=0;
-        int n=1+arr.length; // 1 to n.. 
+        int n=arr.length+1; // 1 to n.. 
         while(i<arr.length){
             if(arr[i]==i+1 || arr[i]==n) i++;
             else{
